@@ -18,6 +18,14 @@ For the underlying REST API, endpoints and authentication, see the official docu
 - Account: Your username, your communities, and revoking the token.
 - Error Handling: Non-success responses throw an error with the HTTP status and the raw response body.
 
+## Medical Information
+
+This SDK is for posts, articles, group messages and webhooks on Medverse. It does not give medical advice and does not read or store medical records.
+
+- Do not send names, contact details, images or health information that could identify a patient.
+- Do not use it for diagnosis, treatment, prescriptions or emergencies.
+- What you publish must follow the laws and professional rules that apply to you.
+
 ## API Token
 
 Create a token in your account settings, as shown in https://docs.medverse.com/developers/create-api-token/. The API needs an active paid membership. Keep the token on your server, never in a browser or an app.
